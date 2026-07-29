@@ -1,1 +1,1 @@
-This is for testing the stagin process.
+This is for testing the staging process.
